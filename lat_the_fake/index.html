@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Minigame Lật Thẻ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: Arial, sans-serif; text-align: center; padding: 20px; }
+  .wrap { max-width: 900px; margin: 0 auto; }
+  .row { display:flex; flex-wrap:wrap; justify-content:center; }
+  img.card { width:80px; height:120px; margin:10px; cursor:pointer; transition: transform .2s; user-select:none; }
+  img.card:hover { transform: scale(1.08); }
+  #status { margin-top:16px; font-weight:bold; min-height:24px; }
+  input { padding:8px 10px; width:260px; max-width:90%; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Minigame Lật Thẻ</h1>
+  <p>Nhập Discord ID:</p>
+  <input id="discordId" type="text" placeholder="ID Discord">
+  <div id="cards" class="row" style="margin-top:20px;"></div>
+  <div id="status"></div>
+</div>
+
+<script>
+const cardsDiv = document.getElementById('cards');
+const statusDiv = document.getElementById('status');
+const discordInput = document.getElementById('discordId');
+const cardCount = 20;
+let losingCard = Math.floor(Math.random() * cardCount) + 1; // 1 thẻ rác
+
+function createCards(){
+  cardsDiv.innerHTML = '';
+  for (let i=1; i<=cardCount; i++){
+    const img = document.createElement('img');
+    img.src = 'aaaaaaa.png';
+    img.alt = 'card';
+    img.className = 'card';
+    img.draggable = false;
+    img.onclick = ()=>chooseCard(i, img);
+    cardsDiv.appendChild(img);
+  }
+}
+function chooseCard(cardNum, img){
+  const discordId = (discordInput.value || '').trim();
+  if (!discordId){ alert('Nhập ID Discord!'); return; }
+
+  if (cardNum === losingCard){
+    img.src = 'lose.png';
+    statusDiv.textContent = '😢 Bạn đã mở trúng thẻ rác!';
+  } else {
+    img.src = 'win.png';
+    statusDiv.textContent = `🎉 Chúc mừng ${discordId}!`;
+    // mở tab mới khi thắng
+    window.open('https://hmgteam.net/GETKEY/key.html?key=adr_keyvvip_1month_a1b7ccdjsiw12fld', '_blank');
+  }
+}
+// khởi tạo
+createCards();
+</script>
+</body>
+</html>
+ 
+</body>
+</html>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
